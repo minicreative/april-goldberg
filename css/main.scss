@@ -164,14 +164,14 @@ body.home {
     &:hover .scrollImages {visibility: visible;}
 
     @include breakpoint(s) {
-        height:auto;
+        height:auto; margin-bottom:60px;
         .metadata {
             width:100%; min-height:auto;
             .links {position:relative; margin-top:10px;}
         }
         .images {
             position:relative; top:auto; left:auto; padding-left:0px;
-            img {height:280px;}
+            img {height:auto; width:90%}
         }
         .scrollImages {
             display:none; top:auto; bottom:80px; right:10px;
